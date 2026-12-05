@@ -126,6 +126,7 @@ Tools used to search translation key usage in project files. Usually they extrac
 - [FormatJS CLI](https://formatjs.io/docs/tooling/cli/) - extract messages from project with FormatJS library
 - [simplelocalize-cli](https://simplelocalize.io/docs/cli/i18n-keys-extraction/) - extract translation keys and messages from various different libraries
 - [IntelliJ plugin for extracting i18n keys](https://github.com/nyavro/i18nPlugin) - IntelliJ idea i18next support plugin works with many frameworks and i18n libraries
+- [Alinea CLI](https://addongo.com/en) - sets up next-intl in a Next.js App Router app, extracts hard-coded texts into message files (rewriting components with t()) and translates only the missing keys
 
 
 ## ☁️ Translation Management Systems
